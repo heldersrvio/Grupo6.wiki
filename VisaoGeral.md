@@ -1,7 +1,6 @@
 # Visão Geral
 
-![Diagrama da VisaoGeral]
-(https://i.imgur.com/ICdIW0u.png)
+![Diagrama da VisaoGeral](https://i.imgur.com/ICdIW0u.png)
 
 O sistema do Brechonline segue o padrão arquitetural em camadas. Nesse casos, três camadas foram adotadas: Visualização, Lógica e Dados.
 
@@ -17,8 +16,7 @@ Para ilustrar, um exemplo: digamos que um cliente clique no botão de 'Comprar' 
 
 ## Camada de Visualização
 
-![Diagrama da Camada de Visualização]
-(https://i.imgur.com/Qwv9pBi.png)
+![Diagrama da Camada de Visualização](https://i.imgur.com/Qwv9pBi.png)
 
 A camada de Visualização é subdivida em três módulos: Navegação, Contas e Produtos. Todos esses módulos ficam contidos dentro de uma Visualização Principal, que acompanha o usuário para onde ele for na aplicação.
 
@@ -32,8 +30,7 @@ Os módulos não se comunicam entre si diretamente, porém partes do mesmo módu
 
 ## Camada da Lógica
 
-![Diagrama da Camada da Lógica]
-(https://i.imgur.com/ondH3UJ.png)
+![Diagrama da Camada da Lógica](https://i.imgur.com/ondH3UJ.png)
 
 Os módulos da camada Lógica correspondem às principais classes de dados do produto. Cada um deles é responsável pela lógica relacionada àquela classe específica. Eles todos fazem parte de uma estrutura Lógica maior, que é responsável por, então, distribuir suas verificações e operações aos módulos adequados e, então, comunicar-se com a camada de Visualização ou a camada de Dados ou receber os resultados dos módulos.
 
