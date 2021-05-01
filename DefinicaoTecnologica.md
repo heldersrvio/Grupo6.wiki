@@ -13,3 +13,5 @@ A aplicação inicialmente criada com *create-react-app* é uma aplicação de a
 Uma outra ferramenta usada no desenvolvimento da aplicação é [*Prettier*](https://prettier.io). *Prettier* automatiza o processo de conformidade do código a um determinado estilo, seja isso em JavaScript, HTML ou CSS. Assim, o código torna-se bem mais legível e limpo aos outros desenvolvedores e não é preciso que ninguém decore todas as regras de estilização decididas pela equipe, elas podem ser incorporadas às configurações da ferramenta.
 
 No que tange ao *back-end* da aplicação, o serviço [*Firebase*](https://firebase.google.com), do Google, foi escolhido como o responsável pela persistência dos dados. O *Firebase* pode ser subóptimo quando se está trabalhando com aplicações mais complexas, com vários tipos diferentes de dados e relações entre eles; porém, como o Brechonline conta apenas com 5 classes principais e se trata de um serviço simples de compra e venda entre usuários, o *Firebase* é suficiente para as necessidades da aplicação.
+
+Por fim, para o *deploy*, é utilizado o [GitHub Pages](https://pages.github.com).
